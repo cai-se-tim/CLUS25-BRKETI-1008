@@ -1,0 +1,32 @@
+id='chatcmpl-XXXXXXXXXXXXXXXXXXXXXXXXXXXXX',
+choices=[
+    Choice(
+        finish_reason='stop', index=0, logprobs=None,
+        message=ChatCompletionMessage(
+            content="That's a great question! The sky looks blue because of a phenomenon called
+Rayleigh scattering. When sunlight reaches Earth's atmosphere, it is scattered in all directions by the gases and
+particles in the air. Blue light from the sun is scattered in all directions and is more likely to be scattered than
+other colors because it travels as shorter, smaller waves. This is why we see the sky as blue during the day.",
+            refusal=None,
+            role='assistant',
+            annotations=[], 
+            audio=None, 
+            function_call=None, 
+            tool_calls=None
+            )
+        )
+    ],
+created=1749153926,
+model='gpt-3.5-turbo-0125', 
+object='chat.completion', 
+service_tier='default', 
+system_fingerprint=None,
+usage=CompletionUsage(
+    completion_tokens=83, prompt_tokens=28, total_tokens=111,
+    completion_tokens_details=CompletionTokensDetails(
+        accepted_prediction_tokens=0, audio_tokens=0, reasoning_tokens=0,rejected_prediction_tokens=0
+    ),
+    prompt_tokens_details=PromptTokensDetails(
+        audio_tokens=0, cached_tokens=0
+    )
+)

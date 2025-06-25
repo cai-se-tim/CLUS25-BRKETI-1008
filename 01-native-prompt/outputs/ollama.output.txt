@@ -1,0 +1,17 @@
+model='llama3.2',
+created_at='2025-06-05T20:14:55.94206Z',
+done=True,
+done_reason='stop',
+total_duration=6665335875,
+load_duration=2025921709,
+prompt_eval_count=42,
+prompt_eval_duration=461024375,
+eval_count=229,
+eval_duration=4176049042,
+message=Message(
+    role='assistant',
+    content="This is one of my favorite questions! So, you know how we can see lots of different colors, like red, green, and yellow? Well, when sunlight comes to our Earth, it's made up of all those colors mixed together. But what makes the sky look blue?\n\nThe reason the sky looks blue is because of something called light scattering. When sunlight enters the Earth's atmosphere, it starts to bounce around all over the place! The shorter, blue wavelengths of light are really good at bouncing off the tiny molecules of gases in the air, like nitrogen and oxygen.\n\nImagine you're playing with a big ol' bowl of blue water beads. When you shake them up, they bounce all around and scatter everywhere! That's kind of what's happening with the blue light when it hits the tiny molecules in the air.\n\nAs we look up at the sky, our eyes see mostly the blue light that's been scattered all over the place, which is why the sky looks blue to us! Isn't that cool?\n\nNow, want to go outside and see if you can find some blue paint or crayons to color the sky?",
+    thinking=None,
+    images=None,
+    tool_calls=None
+)
