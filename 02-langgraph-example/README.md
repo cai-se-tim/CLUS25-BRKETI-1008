@@ -63,6 +63,14 @@ uv init --name langgraph-prompt --bare .
 uv add python-dotenv langgraph langchain-ollama
 ```
 
+Create ecosystem artifacts:
+
+```bash
+uv export --format requirements.txt --output-file requirements.txt
+uv export --format pylock.toml --output-file pylock.toml
+uv export --format cyclonedx1.5 --output-file sbom.json
+```
+
 ## References
 
 - [LangGraph 101](https://github.com/langchain-ai/langgraph-101)
