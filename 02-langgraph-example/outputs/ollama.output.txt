@@ -1,0 +1,21 @@
+content="That's such a great question, little friends!\n\nSo, you know how we can see lots of different colors around us, like red apples and green grass? Well, when sunlight comes from the sun, it has all those colors mixed together.\n\nWhen that sunlight travels through the air in our atmosphere, something cool happens. The shorter, blue wavelengths of light are scattered more than any other color. That means they bounce off the tiny molecules of gases in the air, like nitrogen and oxygen.\n\nSo, when we look up at the sky, what do we see? We see mostly that blue light! It's like the whole sky is painted with a big blue brush!\n\nBut, did you know that sometimes the sky can look more gray or cloudy? That's because there are lots of tiny particles in the air, like dust and water vapor, that scatter the light too. And when all those wavelengths get scattered, it makes the light appear white or gray.\n\nIsn't science amazing?\n\nNow, who wants to draw a picture of a blue sky with some fluffy white clouds?",
+additional_kwargs={} 
+response_metadata={
+    'model': 'llama3.2',
+    'created_at': '2025-06-05T20:49:21.753787Z',
+    'done': True,
+    'done_reason': 'stop',
+    'total_duration': 4119404791,
+    'load_duration': 36446583,
+    'prompt_eval_count': 42,
+    'prompt_eval_duration': 106174625,
+    'eval_count': 216,
+    'eval_duration': 3975758458,
+    'model_name': 'llama3.2'
+}
+id='run--29668fe8-37fb-4ba9-8d7d-246e9b7a6a5a-0' 
+usage_metadata={
+    'input_tokens': 42,
+    'output_tokens': 216,
+    'total_tokens': 258
+}
