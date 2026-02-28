@@ -1,5 +1,7 @@
 # Recording CLI demo with ASCIINEMA
 
+Notes for myself to track how I built the animated GIFs in the presentation.
+
 ### Install asciinema
 
 ```bash
