@@ -1,0 +1,1093 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "serialNumber": "urn:uuid:b14fed99-777f-4389-851f-69a26c6d8b4a",
+  "metadata": {
+    "timestamp": "2026-02-28T15:12:55.840671000Z",
+    "tools": [
+      {
+        "vendor": "Astral Software Inc.",
+        "name": "uv",
+        "version": "0.10.2"
+      }
+    ],
+    "component": {
+      "type": "library",
+      "bom-ref": "server-1@0.1.0",
+      "name": "server",
+      "version": "0.1.0",
+      "properties": [
+        {
+          "name": "uv:package:is_project_root",
+          "value": "true"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "aiofile-2@3.9.0",
+      "name": "aiofile",
+      "version": "3.9.0",
+      "purl": "pkg:pypi/aiofile@3.9.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "annotated-types-3@0.7.0",
+      "name": "annotated-types",
+      "version": "0.7.0",
+      "purl": "pkg:pypi/annotated-types@0.7.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "anyio-4@4.12.1",
+      "name": "anyio",
+      "version": "4.12.1",
+      "purl": "pkg:pypi/anyio@4.12.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "attrs-5@25.4.0",
+      "name": "attrs",
+      "version": "25.4.0",
+      "purl": "pkg:pypi/attrs@25.4.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "authlib-6@1.6.8",
+      "name": "authlib",
+      "version": "1.6.8",
+      "purl": "pkg:pypi/authlib@1.6.8"
+    },
+    {
+      "type": "library",
+      "bom-ref": "beartype-7@0.22.9",
+      "name": "beartype",
+      "version": "0.22.9",
+      "purl": "pkg:pypi/beartype@0.22.9"
+    },
+    {
+      "type": "library",
+      "bom-ref": "cachetools-8@7.0.1",
+      "name": "cachetools",
+      "version": "7.0.1",
+      "purl": "pkg:pypi/cachetools@7.0.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "caio-9@0.9.25",
+      "name": "caio",
+      "version": "0.9.25",
+      "purl": "pkg:pypi/caio@0.9.25"
+    },
+    {
+      "type": "library",
+      "bom-ref": "certifi-10@2026.1.4",
+      "name": "certifi",
+      "version": "2026.1.4",
+      "purl": "pkg:pypi/certifi@2026.1.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "cffi-11@2.0.0",
+      "name": "cffi",
+      "version": "2.0.0",
+      "purl": "pkg:pypi/cffi@2.0.0",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "platform_python_implementation != 'PyPy'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "charset-normalizer-12@3.4.4",
+      "name": "charset-normalizer",
+      "version": "3.4.4",
+      "purl": "pkg:pypi/charset-normalizer@3.4.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "click-13@8.3.1",
+      "name": "click",
+      "version": "8.3.1",
+      "purl": "pkg:pypi/click@8.3.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "colorama-14@0.4.6",
+      "name": "colorama",
+      "version": "0.4.6",
+      "purl": "pkg:pypi/colorama@0.4.6",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "sys_platform == 'win32'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "cryptography-15@46.0.5",
+      "name": "cryptography",
+      "version": "46.0.5",
+      "purl": "pkg:pypi/cryptography@46.0.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "cyclopts-16@4.5.3",
+      "name": "cyclopts",
+      "version": "4.5.3",
+      "purl": "pkg:pypi/cyclopts@4.5.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "dnspython-17@2.8.0",
+      "name": "dnspython",
+      "version": "2.8.0",
+      "purl": "pkg:pypi/dnspython@2.8.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "docstring-parser-18@0.17.0",
+      "name": "docstring-parser",
+      "version": "0.17.0",
+      "purl": "pkg:pypi/docstring-parser@0.17.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "docutils-19@0.22.4",
+      "name": "docutils",
+      "version": "0.22.4",
+      "purl": "pkg:pypi/docutils@0.22.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "email-validator-20@2.3.0",
+      "name": "email-validator",
+      "version": "2.3.0",
+      "purl": "pkg:pypi/email-validator@2.3.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "exceptiongroup-21@1.3.1",
+      "name": "exceptiongroup",
+      "version": "1.3.1",
+      "purl": "pkg:pypi/exceptiongroup@1.3.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "fastmcp-22@3.0.0",
+      "name": "fastmcp",
+      "version": "3.0.0",
+      "purl": "pkg:pypi/fastmcp@3.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "h11-23@0.16.0",
+      "name": "h11",
+      "version": "0.16.0",
+      "purl": "pkg:pypi/h11@0.16.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "httpcore-24@1.0.9",
+      "name": "httpcore",
+      "version": "1.0.9",
+      "purl": "pkg:pypi/httpcore@1.0.9"
+    },
+    {
+      "type": "library",
+      "bom-ref": "httpx-25@0.28.1",
+      "name": "httpx",
+      "version": "0.28.1",
+      "purl": "pkg:pypi/httpx@0.28.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "httpx-sse-26@0.4.3",
+      "name": "httpx-sse",
+      "version": "0.4.3",
+      "purl": "pkg:pypi/httpx-sse@0.4.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "idna-27@3.11",
+      "name": "idna",
+      "version": "3.11",
+      "purl": "pkg:pypi/idna@3.11"
+    },
+    {
+      "type": "library",
+      "bom-ref": "importlib-metadata-28@8.7.1",
+      "name": "importlib-metadata",
+      "version": "8.7.1",
+      "purl": "pkg:pypi/importlib-metadata@8.7.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "intersight-29@1.0.11.2026021105",
+      "name": "intersight",
+      "version": "1.0.11.2026021105",
+      "purl": "pkg:pypi/intersight@1.0.11.2026021105"
+    },
+    {
+      "type": "library",
+      "bom-ref": "jaraco-classes-30@3.4.0",
+      "name": "jaraco-classes",
+      "version": "3.4.0",
+      "purl": "pkg:pypi/jaraco-classes@3.4.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "jaraco-context-31@6.1.0",
+      "name": "jaraco-context",
+      "version": "6.1.0",
+      "purl": "pkg:pypi/jaraco-context@6.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "jaraco-functools-32@4.4.0",
+      "name": "jaraco-functools",
+      "version": "4.4.0",
+      "purl": "pkg:pypi/jaraco-functools@4.4.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "jeepney-33@0.9.0",
+      "name": "jeepney",
+      "version": "0.9.0",
+      "purl": "pkg:pypi/jeepney@0.9.0",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "sys_platform == 'linux'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "jsonref-34@1.1.0",
+      "name": "jsonref",
+      "version": "1.1.0",
+      "purl": "pkg:pypi/jsonref@1.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "jsonschema-35@4.26.0",
+      "name": "jsonschema",
+      "version": "4.26.0",
+      "purl": "pkg:pypi/jsonschema@4.26.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "jsonschema-path-36@0.3.4",
+      "name": "jsonschema-path",
+      "version": "0.3.4",
+      "purl": "pkg:pypi/jsonschema-path@0.3.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "jsonschema-specifications-37@2025.9.1",
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1",
+      "purl": "pkg:pypi/jsonschema-specifications@2025.9.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "keyring-38@25.7.0",
+      "name": "keyring",
+      "version": "25.7.0",
+      "purl": "pkg:pypi/keyring@25.7.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "markdown-it-py-39@4.0.0",
+      "name": "markdown-it-py",
+      "version": "4.0.0",
+      "purl": "pkg:pypi/markdown-it-py@4.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mcp-40@1.26.0",
+      "name": "mcp",
+      "version": "1.26.0",
+      "purl": "pkg:pypi/mcp@1.26.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mdurl-41@0.1.2",
+      "name": "mdurl",
+      "version": "0.1.2",
+      "purl": "pkg:pypi/mdurl@0.1.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "more-itertools-42@10.8.0",
+      "name": "more-itertools",
+      "version": "10.8.0",
+      "purl": "pkg:pypi/more-itertools@10.8.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "openapi-pydantic-43@0.5.1",
+      "name": "openapi-pydantic",
+      "version": "0.5.1",
+      "purl": "pkg:pypi/openapi-pydantic@0.5.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "opentelemetry-api-44@1.39.1",
+      "name": "opentelemetry-api",
+      "version": "1.39.1",
+      "purl": "pkg:pypi/opentelemetry-api@1.39.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "packaging-45@26.0",
+      "name": "packaging",
+      "version": "26.0",
+      "purl": "pkg:pypi/packaging@26.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pathable-46@0.4.4",
+      "name": "pathable",
+      "version": "0.4.4",
+      "purl": "pkg:pypi/pathable@0.4.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pem-47@23.1.0",
+      "name": "pem",
+      "version": "23.1.0",
+      "purl": "pkg:pypi/pem@23.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "platformdirs-48@4.9.2",
+      "name": "platformdirs",
+      "version": "4.9.2",
+      "purl": "pkg:pypi/platformdirs@4.9.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "py-key-value-aio-49@0.4.4",
+      "name": "py-key-value-aio",
+      "version": "0.4.4",
+      "purl": "pkg:pypi/py-key-value-aio@0.4.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pycparser-50@3.0",
+      "name": "pycparser",
+      "version": "3.0",
+      "purl": "pkg:pypi/pycparser@3.0",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "implementation_name != 'PyPy' and platform_python_implementation != 'PyPy'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pycryptodome-51@3.23.0",
+      "name": "pycryptodome",
+      "version": "3.23.0",
+      "purl": "pkg:pypi/pycryptodome@3.23.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pydantic-52@2.12.5",
+      "name": "pydantic",
+      "version": "2.12.5",
+      "purl": "pkg:pypi/pydantic@2.12.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pydantic-core-53@2.41.5",
+      "name": "pydantic-core",
+      "version": "2.41.5",
+      "purl": "pkg:pypi/pydantic-core@2.41.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pydantic-settings-54@2.13.1",
+      "name": "pydantic-settings",
+      "version": "2.13.1",
+      "purl": "pkg:pypi/pydantic-settings@2.13.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pygments-55@2.19.2",
+      "name": "pygments",
+      "version": "2.19.2",
+      "purl": "pkg:pypi/pygments@2.19.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pyjwt-56@2.11.0",
+      "name": "pyjwt",
+      "version": "2.11.0",
+      "purl": "pkg:pypi/pyjwt@2.11.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pyperclip-57@1.11.0",
+      "name": "pyperclip",
+      "version": "1.11.0",
+      "purl": "pkg:pypi/pyperclip@1.11.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "python-dateutil-58@2.9.0.post0",
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "purl": "pkg:pypi/python-dateutil@2.9.0.post0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "python-dotenv-59@1.2.1",
+      "name": "python-dotenv",
+      "version": "1.2.1",
+      "purl": "pkg:pypi/python-dotenv@1.2.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "python-multipart-60@0.0.22",
+      "name": "python-multipart",
+      "version": "0.0.22",
+      "purl": "pkg:pypi/python-multipart@0.0.22"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pywin32-61@311",
+      "name": "pywin32",
+      "version": "311",
+      "purl": "pkg:pypi/pywin32@311",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "sys_platform == 'win32'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pywin32-ctypes-62@0.2.3",
+      "name": "pywin32-ctypes",
+      "version": "0.2.3",
+      "purl": "pkg:pypi/pywin32-ctypes@0.2.3",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "sys_platform == 'win32'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pyyaml-63@6.0.3",
+      "name": "pyyaml",
+      "version": "6.0.3",
+      "purl": "pkg:pypi/pyyaml@6.0.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "referencing-64@0.36.2",
+      "name": "referencing",
+      "version": "0.36.2",
+      "purl": "pkg:pypi/referencing@0.36.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "requests-65@2.32.5",
+      "name": "requests",
+      "version": "2.32.5",
+      "purl": "pkg:pypi/requests@2.32.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "rich-66@14.3.3",
+      "name": "rich",
+      "version": "14.3.3",
+      "purl": "pkg:pypi/rich@14.3.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "rich-rst-67@1.3.2",
+      "name": "rich-rst",
+      "version": "1.3.2",
+      "purl": "pkg:pypi/rich-rst@1.3.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "rpds-py-68@0.30.0",
+      "name": "rpds-py",
+      "version": "0.30.0",
+      "purl": "pkg:pypi/rpds-py@0.30.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "secretstorage-69@3.5.0",
+      "name": "secretstorage",
+      "version": "3.5.0",
+      "purl": "pkg:pypi/secretstorage@3.5.0",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "sys_platform == 'linux'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "six-70@1.17.0",
+      "name": "six",
+      "version": "1.17.0",
+      "purl": "pkg:pypi/six@1.17.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "sse-starlette-71@3.2.0",
+      "name": "sse-starlette",
+      "version": "3.2.0",
+      "purl": "pkg:pypi/sse-starlette@3.2.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "starlette-72@0.52.1",
+      "name": "starlette",
+      "version": "0.52.1",
+      "purl": "pkg:pypi/starlette@0.52.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "typing-extensions-73@4.15.0",
+      "name": "typing-extensions",
+      "version": "4.15.0",
+      "purl": "pkg:pypi/typing-extensions@4.15.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "typing-inspection-74@0.4.2",
+      "name": "typing-inspection",
+      "version": "0.4.2",
+      "purl": "pkg:pypi/typing-inspection@0.4.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "urllib3-75@2.6.3",
+      "name": "urllib3",
+      "version": "2.6.3",
+      "purl": "pkg:pypi/urllib3@2.6.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "uvicorn-76@0.41.0",
+      "name": "uvicorn",
+      "version": "0.41.0",
+      "purl": "pkg:pypi/uvicorn@0.41.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "watchfiles-77@1.1.1",
+      "name": "watchfiles",
+      "version": "1.1.1",
+      "purl": "pkg:pypi/watchfiles@1.1.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "websockets-78@16.0",
+      "name": "websockets",
+      "version": "16.0",
+      "purl": "pkg:pypi/websockets@16.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "zipp-79@3.23.0",
+      "name": "zipp",
+      "version": "3.23.0",
+      "purl": "pkg:pypi/zipp@3.23.0"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "aiofile-2@3.9.0",
+      "dependsOn": [
+        "caio-9@0.9.25"
+      ]
+    },
+    {
+      "ref": "annotated-types-3@0.7.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "anyio-4@4.12.1",
+      "dependsOn": [
+        "idna-27@3.11"
+      ]
+    },
+    {
+      "ref": "attrs-5@25.4.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "authlib-6@1.6.8",
+      "dependsOn": [
+        "cryptography-15@46.0.5"
+      ]
+    },
+    {
+      "ref": "beartype-7@0.22.9",
+      "dependsOn": []
+    },
+    {
+      "ref": "cachetools-8@7.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "caio-9@0.9.25",
+      "dependsOn": []
+    },
+    {
+      "ref": "certifi-10@2026.1.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "cffi-11@2.0.0",
+      "dependsOn": [
+        "pycparser-50@3.0"
+      ]
+    },
+    {
+      "ref": "charset-normalizer-12@3.4.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "click-13@8.3.1",
+      "dependsOn": [
+        "colorama-14@0.4.6"
+      ]
+    },
+    {
+      "ref": "colorama-14@0.4.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "cryptography-15@46.0.5",
+      "dependsOn": [
+        "cffi-11@2.0.0"
+      ]
+    },
+    {
+      "ref": "cyclopts-16@4.5.3",
+      "dependsOn": [
+        "attrs-5@25.4.0",
+        "docstring-parser-18@0.17.0",
+        "rich-66@14.3.3",
+        "rich-rst-67@1.3.2"
+      ]
+    },
+    {
+      "ref": "dnspython-17@2.8.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "docstring-parser-18@0.17.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "docutils-19@0.22.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "email-validator-20@2.3.0",
+      "dependsOn": [
+        "dnspython-17@2.8.0",
+        "idna-27@3.11"
+      ]
+    },
+    {
+      "ref": "exceptiongroup-21@1.3.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "fastmcp-22@3.0.0",
+      "dependsOn": [
+        "authlib-6@1.6.8",
+        "cyclopts-16@4.5.3",
+        "exceptiongroup-21@1.3.1",
+        "httpx-25@0.28.1",
+        "jsonref-34@1.1.0",
+        "jsonschema-path-36@0.3.4",
+        "mcp-40@1.26.0",
+        "openapi-pydantic-43@0.5.1",
+        "opentelemetry-api-44@1.39.1",
+        "packaging-45@26.0",
+        "platformdirs-48@4.9.2",
+        "py-key-value-aio-49@0.4.4",
+        "pydantic-52@2.12.5",
+        "pyperclip-57@1.11.0",
+        "python-dotenv-59@1.2.1",
+        "pyyaml-63@6.0.3",
+        "rich-66@14.3.3",
+        "uvicorn-76@0.41.0",
+        "watchfiles-77@1.1.1",
+        "websockets-78@16.0"
+      ]
+    },
+    {
+      "ref": "h11-23@0.16.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "httpcore-24@1.0.9",
+      "dependsOn": [
+        "certifi-10@2026.1.4",
+        "h11-23@0.16.0"
+      ]
+    },
+    {
+      "ref": "httpx-25@0.28.1",
+      "dependsOn": [
+        "anyio-4@4.12.1",
+        "certifi-10@2026.1.4",
+        "httpcore-24@1.0.9",
+        "idna-27@3.11"
+      ]
+    },
+    {
+      "ref": "httpx-sse-26@0.4.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "idna-27@3.11",
+      "dependsOn": []
+    },
+    {
+      "ref": "importlib-metadata-28@8.7.1",
+      "dependsOn": [
+        "zipp-79@3.23.0"
+      ]
+    },
+    {
+      "ref": "intersight-29@1.0.11.2026021105",
+      "dependsOn": [
+        "pem-47@23.1.0",
+        "pycryptodome-51@3.23.0",
+        "python-dateutil-58@2.9.0.post0",
+        "urllib3-75@2.6.3"
+      ]
+    },
+    {
+      "ref": "jaraco-classes-30@3.4.0",
+      "dependsOn": [
+        "more-itertools-42@10.8.0"
+      ]
+    },
+    {
+      "ref": "jaraco-context-31@6.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "jaraco-functools-32@4.4.0",
+      "dependsOn": [
+        "more-itertools-42@10.8.0"
+      ]
+    },
+    {
+      "ref": "jeepney-33@0.9.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "jsonref-34@1.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "jsonschema-35@4.26.0",
+      "dependsOn": [
+        "attrs-5@25.4.0",
+        "jsonschema-specifications-37@2025.9.1",
+        "referencing-64@0.36.2",
+        "rpds-py-68@0.30.0"
+      ]
+    },
+    {
+      "ref": "jsonschema-path-36@0.3.4",
+      "dependsOn": [
+        "pathable-46@0.4.4",
+        "pyyaml-63@6.0.3",
+        "referencing-64@0.36.2",
+        "requests-65@2.32.5"
+      ]
+    },
+    {
+      "ref": "jsonschema-specifications-37@2025.9.1",
+      "dependsOn": [
+        "referencing-64@0.36.2"
+      ]
+    },
+    {
+      "ref": "keyring-38@25.7.0",
+      "dependsOn": [
+        "jaraco-classes-30@3.4.0",
+        "jaraco-context-31@6.1.0",
+        "jaraco-functools-32@4.4.0",
+        "jeepney-33@0.9.0",
+        "pywin32-ctypes-62@0.2.3",
+        "secretstorage-69@3.5.0"
+      ]
+    },
+    {
+      "ref": "markdown-it-py-39@4.0.0",
+      "dependsOn": [
+        "mdurl-41@0.1.2"
+      ]
+    },
+    {
+      "ref": "mcp-40@1.26.0",
+      "dependsOn": [
+        "anyio-4@4.12.1",
+        "httpx-25@0.28.1",
+        "httpx-sse-26@0.4.3",
+        "jsonschema-35@4.26.0",
+        "pydantic-52@2.12.5",
+        "pydantic-settings-54@2.13.1",
+        "pyjwt-56@2.11.0",
+        "python-multipart-60@0.0.22",
+        "pywin32-61@311",
+        "sse-starlette-71@3.2.0",
+        "starlette-72@0.52.1",
+        "typing-extensions-73@4.15.0",
+        "typing-inspection-74@0.4.2",
+        "uvicorn-76@0.41.0"
+      ]
+    },
+    {
+      "ref": "mdurl-41@0.1.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "more-itertools-42@10.8.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "openapi-pydantic-43@0.5.1",
+      "dependsOn": [
+        "pydantic-52@2.12.5"
+      ]
+    },
+    {
+      "ref": "opentelemetry-api-44@1.39.1",
+      "dependsOn": [
+        "importlib-metadata-28@8.7.1",
+        "typing-extensions-73@4.15.0"
+      ]
+    },
+    {
+      "ref": "packaging-45@26.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pathable-46@0.4.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pem-47@23.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "platformdirs-48@4.9.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "py-key-value-aio-49@0.4.4",
+      "dependsOn": [
+        "aiofile-2@3.9.0",
+        "anyio-4@4.12.1",
+        "beartype-7@0.22.9",
+        "cachetools-8@7.0.1",
+        "keyring-38@25.7.0",
+        "typing-extensions-73@4.15.0"
+      ]
+    },
+    {
+      "ref": "pycparser-50@3.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pycryptodome-51@3.23.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pydantic-52@2.12.5",
+      "dependsOn": [
+        "annotated-types-3@0.7.0",
+        "email-validator-20@2.3.0",
+        "pydantic-core-53@2.41.5",
+        "typing-extensions-73@4.15.0",
+        "typing-inspection-74@0.4.2"
+      ]
+    },
+    {
+      "ref": "pydantic-core-53@2.41.5",
+      "dependsOn": [
+        "typing-extensions-73@4.15.0"
+      ]
+    },
+    {
+      "ref": "pydantic-settings-54@2.13.1",
+      "dependsOn": [
+        "pydantic-52@2.12.5",
+        "python-dotenv-59@1.2.1",
+        "typing-inspection-74@0.4.2"
+      ]
+    },
+    {
+      "ref": "pygments-55@2.19.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pyjwt-56@2.11.0",
+      "dependsOn": [
+        "cryptography-15@46.0.5"
+      ]
+    },
+    {
+      "ref": "pyperclip-57@1.11.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "python-dateutil-58@2.9.0.post0",
+      "dependsOn": [
+        "six-70@1.17.0"
+      ]
+    },
+    {
+      "ref": "python-dotenv-59@1.2.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "python-multipart-60@0.0.22",
+      "dependsOn": []
+    },
+    {
+      "ref": "pywin32-61@311",
+      "dependsOn": []
+    },
+    {
+      "ref": "pywin32-ctypes-62@0.2.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pyyaml-63@6.0.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "referencing-64@0.36.2",
+      "dependsOn": [
+        "attrs-5@25.4.0",
+        "rpds-py-68@0.30.0"
+      ]
+    },
+    {
+      "ref": "requests-65@2.32.5",
+      "dependsOn": [
+        "certifi-10@2026.1.4",
+        "charset-normalizer-12@3.4.4",
+        "idna-27@3.11",
+        "urllib3-75@2.6.3"
+      ]
+    },
+    {
+      "ref": "rich-66@14.3.3",
+      "dependsOn": [
+        "markdown-it-py-39@4.0.0",
+        "pygments-55@2.19.2"
+      ]
+    },
+    {
+      "ref": "rich-rst-67@1.3.2",
+      "dependsOn": [
+        "docutils-19@0.22.4",
+        "rich-66@14.3.3"
+      ]
+    },
+    {
+      "ref": "rpds-py-68@0.30.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "secretstorage-69@3.5.0",
+      "dependsOn": [
+        "cryptography-15@46.0.5",
+        "jeepney-33@0.9.0"
+      ]
+    },
+    {
+      "ref": "server-1@0.1.0",
+      "dependsOn": [
+        "fastmcp-22@3.0.0",
+        "intersight-29@1.0.11.2026021105",
+        "python-dotenv-59@1.2.1"
+      ]
+    },
+    {
+      "ref": "six-70@1.17.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "sse-starlette-71@3.2.0",
+      "dependsOn": [
+        "anyio-4@4.12.1",
+        "starlette-72@0.52.1"
+      ]
+    },
+    {
+      "ref": "starlette-72@0.52.1",
+      "dependsOn": [
+        "anyio-4@4.12.1"
+      ]
+    },
+    {
+      "ref": "typing-extensions-73@4.15.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "typing-inspection-74@0.4.2",
+      "dependsOn": [
+        "typing-extensions-73@4.15.0"
+      ]
+    },
+    {
+      "ref": "urllib3-75@2.6.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "uvicorn-76@0.41.0",
+      "dependsOn": [
+        "click-13@8.3.1",
+        "h11-23@0.16.0"
+      ]
+    },
+    {
+      "ref": "watchfiles-77@1.1.1",
+      "dependsOn": [
+        "anyio-4@4.12.1"
+      ]
+    },
+    {
+      "ref": "websockets-78@16.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "zipp-79@3.23.0",
+      "dependsOn": []
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[project]
+name = "intersight-mcp-server"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "fastmcp>=3.0.0",
+    "intersight>=1.0.11.2026021105",
+    "langchain>=1.2.10",
+    "langchain-mcp-adapters>=0.2.1",
+    "langchain-ollama>=1.0.1",
+    "langgraph>=1.0.8",
+    "python-dotenv>=1.2.1",
+]
+
+[tool.uv.workspace]
+members = [
+    "01-python-intersight",
+    "02-langchain-intersight",
+    "02-langgraph-intersight",
+    "03-mcp-intersight",
+    "03-mcp-intersight/client",
+    "03-mcp-intersight/server",
+]

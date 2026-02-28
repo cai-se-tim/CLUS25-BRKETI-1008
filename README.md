@@ -31,6 +31,7 @@ The content is broken up into the following directories/projects:
 - [LangChain RAG Part 1](https://python.langchain.com/docs/tutorials/rag/)
 - [LangChain RAG Part 2](https://python.langchain.com/docs/tutorials/qa_chat_history/)
 - [LangGraph Agentic RAG](https://langchain-ai.github.io/langgraph/tutorials/rag/langgraph_agentic_rag/)
+- [LangGraph Adaptive RAG](https://langchain-ai.github.io/langgraph/tutorials/rag/langgraph_adaptive_rag_local/)
 
 ## FastAPI MCP
 

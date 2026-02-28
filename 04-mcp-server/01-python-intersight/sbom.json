@@ -1,0 +1,123 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "serialNumber": "urn:uuid:4d8635e1-b816-4fab-a4a9-85e2d7f22ac6",
+  "metadata": {
+    "timestamp": "2026-02-19T19:11:16.489816000Z",
+    "tools": [
+      {
+        "vendor": "Astral Software Inc.",
+        "name": "uv",
+        "version": "0.10.2"
+      }
+    ],
+    "component": {
+      "type": "library",
+      "bom-ref": "01-python-intersight-1@0.1.0",
+      "name": "01-python-intersight",
+      "version": "0.1.0",
+      "properties": [
+        {
+          "name": "uv:package:is_project_root",
+          "value": "true"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "intersight-2@1.0.11.2026021105",
+      "name": "intersight",
+      "version": "1.0.11.2026021105",
+      "purl": "pkg:pypi/intersight@1.0.11.2026021105"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pem-3@23.1.0",
+      "name": "pem",
+      "version": "23.1.0",
+      "purl": "pkg:pypi/pem@23.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pycryptodome-4@3.23.0",
+      "name": "pycryptodome",
+      "version": "3.23.0",
+      "purl": "pkg:pypi/pycryptodome@3.23.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "python-dateutil-5@2.9.0.post0",
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "purl": "pkg:pypi/python-dateutil@2.9.0.post0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "python-dotenv-6@1.2.1",
+      "name": "python-dotenv",
+      "version": "1.2.1",
+      "purl": "pkg:pypi/python-dotenv@1.2.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "six-7@1.17.0",
+      "name": "six",
+      "version": "1.17.0",
+      "purl": "pkg:pypi/six@1.17.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "urllib3-8@2.6.3",
+      "name": "urllib3",
+      "version": "2.6.3",
+      "purl": "pkg:pypi/urllib3@2.6.3"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "01-python-intersight-1@0.1.0",
+      "dependsOn": [
+        "intersight-2@1.0.11.2026021105",
+        "python-dotenv-6@1.2.1"
+      ]
+    },
+    {
+      "ref": "intersight-2@1.0.11.2026021105",
+      "dependsOn": [
+        "pem-3@23.1.0",
+        "pycryptodome-4@3.23.0",
+        "python-dateutil-5@2.9.0.post0",
+        "urllib3-8@2.6.3"
+      ]
+    },
+    {
+      "ref": "pem-3@23.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pycryptodome-4@3.23.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "python-dateutil-5@2.9.0.post0",
+      "dependsOn": [
+        "six-7@1.17.0"
+      ]
+    },
+    {
+      "ref": "python-dotenv-6@1.2.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "six-7@1.17.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "urllib3-8@2.6.3",
+      "dependsOn": []
+    }
+  ]
+}

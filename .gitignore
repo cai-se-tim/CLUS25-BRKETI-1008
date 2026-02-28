@@ -1,6 +1,10 @@
 ## Mac artifacts
 .DS_Store
 
+## Intersight Secrets
+*.pem
+*-SecretKey.txt
+
 ## GitHub Python gitignore
 
 # Byte-compiled / optimized / DLL files
